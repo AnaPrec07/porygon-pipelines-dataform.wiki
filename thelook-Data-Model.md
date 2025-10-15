@@ -1,3 +1,4 @@
+```
 Table trx_fct {
   order_id integer [pk]
   product_id integer [pk]
@@ -59,3 +60,4 @@ Ref: trx_fct.inventory_item_id - inventory_dim.inventory_item_id
 Ref: trx_fct.user_id > user_dim.user_id
 
 Ref: event_fct.user_id > user_dim.user_id
+```
