@@ -153,3 +153,7 @@ erDiagram
 - **Dimension Tables**: `order_dim`, `product_dim`, `user_dim`, and `inventory_dim` contain descriptive attributes
 - **Composite Primary Key**: `trx_fct` uses a composite primary key of `order_id`, `product_id`, and `inventory_item_id`
 - **Data Types**: Fixed typos in original schema (`ingeger` → `integer`, `integetr` → `integer`)
+
+
+### References:
+For more information please visit: https://dbdocs.io/anamargaritapreciado/thelook?view=changelog
