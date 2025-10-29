@@ -2,9 +2,7 @@
 graph TB
     %% External Data Sources
     subgraph "Data Sources"
-        PUB_DATA[("
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/a0077c8e-9ffb-49f8-aa86-21e48c80ee3d" />
-**BigQuery Public Dataset**<br/>thelook_ecommerce<br/> Raw E-commerce Data")]
+        PUB_DATA[("**BigQuery Public Dataset**<br/>thelook_ecommerce<br/> Raw E-commerce Data")]
         CONFIG[("**Cloud Storage**<br/> Business Config Files")]
     end
 
