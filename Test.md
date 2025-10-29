@@ -13,12 +13,12 @@ graph TB
 
     %% Storage & Compute
     subgraph "Data Warehouse"
-        BIGQUERY[("Google BigQuery<br/> Serverless Data Warehouse<br/>• Staging Layer<br/>• Dimensional Model<br/>• Analytics Views")]
+        BIGQUERY[("Google BigQuery<br/> Serverless Data Warehouse<br/>")]
     end
 
     %% Analytics & Visualization
     subgraph "Business Intelligence"
-        LOOKER[("Looker Studio<br/> Interactive Dashboards<br/>• Executive Summary<br/>• Profit Analysis")]
+        LOOKER[("Looker Studio<br/> Interactive Dashboards<br/>")]
     end
 
     %% Data Flow
