@@ -40,3 +40,6 @@ graph TB
     class LOOKER analyticsStyle
     class JS_UTILS utilsStyle
 ```
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/af08afbd-e10d-4052-aa8d-5f49b19144ed" />
+
