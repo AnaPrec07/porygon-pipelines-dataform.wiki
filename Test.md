@@ -33,14 +33,6 @@ graph TB
     BIGQUERY -->|Analytics Data| LOOKER
     JS_UTILS -.->|Utilities| DATAFORM
 
-    %% Technology Labels
-    subgraph "Technology Stack"
-        TECH1[("🔵 Google Cloud Platform")]
-        TECH2[("📊 SQL-First Approach")]
-        TECH3[("☁️ Serverless Architecture")]
-        TECH4[("🔄 GitOps Workflow")]
-    end
-
     %% Data Pipeline Stages
     classDef sourceStyle fill:#FFF3CD,stroke:#856404,stroke-width:3px
     classDef processStyle fill:#D4EDDA,stroke:#155724,stroke-width:3px
