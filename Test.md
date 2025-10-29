@@ -21,11 +21,6 @@ graph TB
         LOOKER[("Looker Studio<br/>📈 Interactive Dashboards<br/>• Executive Summary<br/>• Profit Analysis")]
     end
 
-    %% Shared Components
-    subgraph "Utilities & Documentation"
-        JS_UTILS[("JavaScript Modules<br/>📝 Shared Functions<br/>• Date Utilities<br/>• Documentation")]
-    end
-
     %% Data Flow
     PUB_DATA -->|Raw Data| DATAFORM
     CONFIG -->|Configuration| DATAFORM
