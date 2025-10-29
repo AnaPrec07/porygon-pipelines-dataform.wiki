@@ -1,4 +1,4 @@
-mermaid
+```mermaid
 graph TB
     %% External Data Sources
     subgraph "Data Sources"
@@ -39,3 +39,4 @@ graph TB
     class BIGQUERY storageStyle
     class LOOKER analyticsStyle
     class JS_UTILS utilsStyle
+```
