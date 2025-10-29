@@ -3,27 +3,27 @@ graph TB
     %% External Data Sources
     subgraph "Data Sources"
         PUB_DATA[("**BigQuery Public Dataset**<br/>thelook_ecommerce<br/> Raw E-commerce Data")]
-        CONFIG[("**Cloud Storage**<br/>📁 Business Config Files")]
+        CONFIG[("**Cloud Storage**<br/> Business Config Files")]
     end
 
     %% Processing Layer
     subgraph "Data Processing & Transformation"
-        DATAFORM[("Google Dataform<br/>🔄 SQL-based ETL<br/>• Git Version Control<br/>• Data Quality Checks<br/>• Dependency Management")]
+        DATAFORM[("**Google Dataform**<br/> SQL-based ETL<br/>• Git Version Control<br/>• Data Quality Checks<br/>• Dependency Management")]
     end
 
     %% Storage & Compute
     subgraph "Data Warehouse"
-        BIGQUERY[("Google BigQuery<br/>🏬 Serverless Data Warehouse<br/>• Staging Layer<br/>• Dimensional Model<br/>• Analytics Views")]
+        BIGQUERY[("Google BigQuery<br/> Serverless Data Warehouse<br/>• Staging Layer<br/>• Dimensional Model<br/>• Analytics Views")]
     end
 
     %% Analytics & Visualization
     subgraph "Business Intelligence"
-        LOOKER[("Looker Studio<br/>📈 Interactive Dashboards<br/>• Executive Summary<br/>• Profit Analysis")]
+        LOOKER[("Looker Studio<br/> Interactive Dashboards<br/>• Executive Summary<br/>• Profit Analysis")]
     end
 
     %% Data Flow
     PUB_DATA -->|Raw Data| DATAFORM
-    CONFIG -->|Configuration| DATAFORM
+    CONFIG -->|Configuration Files| DATAFORM
     DATAFORM -->|Transformed Data| BIGQUERY
     BIGQUERY -->|Analytics Data| LOOKER
 
