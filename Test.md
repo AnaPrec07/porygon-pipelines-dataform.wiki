@@ -26,7 +26,6 @@ graph TB
     CONFIG -->|Configuration| DATAFORM
     DATAFORM -->|Transformed Data| BIGQUERY
     BIGQUERY -->|Analytics Data| LOOKER
-    JS_UTILS -.->|Utilities| DATAFORM
 
     %% Data Pipeline Stages
     classDef sourceStyle fill:#FFF3CD,stroke:#856404,stroke-width:3px
