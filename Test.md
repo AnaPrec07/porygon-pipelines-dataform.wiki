@@ -7,7 +7,7 @@ graph TB
     end
 
     %% Processing Layer
-    subgraph "ETL Data Processing"
+    subgraph "ETL Pipelines"
         DATAFORM[("**Google Dataform**<br/> SQL-based ETL<br/>• Git Version Control<br/>• Data Quality Checks<br/>• Dependency Management")]
     end
 
